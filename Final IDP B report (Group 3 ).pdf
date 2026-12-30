@@ -1,3 +1,0 @@
-git mv "Final IDP B report (Group 3 ).pdf" "documentation/Final IDP B report (Group 3 ).pdf"
-git commit -m "Move IDP B final report to documentation folder"
-git push origin main

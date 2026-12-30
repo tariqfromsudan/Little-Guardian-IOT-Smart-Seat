@@ -1,6 +1,6 @@
 ## Overview
 
-Little Guardian is an IoT based smart baby seat monitoring prototype developed under GuardianTech Solutions for the UCSI University Integrated Design Project (IDP B, BEE4073), supervised by Asst. Prof. Ts. Dr. Farah Adilah binti Jamaludin. It is designed as a low cost add on to existing child restraint systems rather than a replacement for ECE certified crash seats, targeting pediatric vehicular heatstroke and unattended child incidents in Malaysia.
+IoT-based smart baby seat monitoring prototype designed as a low-cost child restraint system, targeting pediatric vehicular heatstroke and unattended-child incidents in Malaysia
 
 ## Core System & Architecture
 
